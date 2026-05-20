@@ -85,3 +85,29 @@ Vandaag wordt Docker overal gebruikt:
 Zelfs grote bedrijven zoals Netflix, Spotify en Google gebruiken containertechnologie.
 
 
+# Stappenplan voor de installatie van Docker
+
+### Stap 1: Docker Desktop downloaden
+Ga naar: https://www.docker.com/products/docker-desktop/
+
+En download daar de versie voor jouw besturingssysteem.
+
+<img width="700" height="494" alt="image" src="https://github.com/user-attachments/assets/3f0a2b05-3421-46fc-84dc-2107b0c8f24e" />
+
+### Stap 2: Installeren
+Open het installatiebestand en klik gewoon op 'ok'.
+
+<img width="338" height="258" alt="image" src="https://github.com/user-attachments/assets/81f492b0-e218-41c1-a58b-68c7e6a56782" />
+
+### Stap 3: Docker starten
+Open Docker Desktop.
+
+<img width="550" height="497" alt="image" src="https://github.com/user-attachments/assets/3a4b35fb-8776-4545-a8e9-1345d6720b90" />
+
+
+# Basis Dockercommando’s
+
+* Docker ps - Dit commando toont alle actieve containers.
+<img width="900" height="37" alt="image" src="https://github.com/user-attachments/assets/b6790aa0-cb03-472d-a645-19a22580fbf9" />
+
+
