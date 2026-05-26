@@ -107,19 +107,90 @@ Open Docker Desktop.
 
 # Basis Dockercommando’s
 
-* Docker ps - Dit commando toont alle actieve containers.
+> **Docker ps**
+
+Dit commando toont alle actieve containers.
 Het toont:
 1. welke containers momenteel draaien
 1. welke poorten gebruikt worden
 1. de naam van de containers
 <img width="900" height="37" alt="image" src="https://github.com/user-attachments/assets/b6790aa0-cb03-472d-a645-19a22580fbf9" />
 
-* docker logs -f 'ContainerName' - Live logs bekijken van een container. (zonder -f toont het alles wat een container uitvoert of als het foutmeldingen geeft.
+***
+
+> **docker logs -f 'ContainerName'**
+
+Dit commando toont de live logs van een container.
+
 <img width="1188" height="415" alt="image" src="https://github.com/user-attachments/assets/8dd7e277-8ec8-4248-99e3-4d353779cac2" />
 
-docker stop 'ContainerName' - Stopt een actieve container.
+***
+
+> **docker stop 'ContainerName'**
+
+Dit commando stopt een actieve container.
 Dit is een handig commando wanneer je een container niet meer nodig hebt.
 
 <img width="545" height="52" alt="image" src="https://github.com/user-attachments/assets/89368e4a-ddfe-4d34-975e-123862d2728e" />
 
+# Dockerfile
+### Wat is een Dockerfile?
 
+Een Dockerfile is een tekstbestand met instructies waarmee Docker automatisch een image kan bouwen.
+
+Hierin staat:
+
+* welke basisimage gebruikt wordt
+* welke bestanden gekopieerd worden
+* welke dependencies geïnstalleerd worden
+* welk commando gestart moet worden
+
+### voorbeeld van een Dockerfile:
+
+<img width="457" height="131" alt="image" src="https://github.com/user-attachments/assets/87423ac5-7e7a-4496-9b24-fd2f3d296a5e" />
+
+* FROM nginx:alpine - Deze lijn zegt welke basis Docker moet gebruiken om de container te maken. Hier wordt NGINX gebruikt, een programma dat websites kan tonen in de browser. Alpine is een kleine en lichte versie van Linux, waardoor de container minder opslagruimte gebruikt en sneller opstart.
+
+* COPY index.html /usr/share/nginx/html/index.html - Kopieert het bestand index.html naar de webmap van NGINX binnen de container. Daardoor kan de website weergegeven worden wanneer de container draait.
+
+* EXPOSE 80 - Geeft aan dat de container poort 80 gebruikt. Poort 80 is de standaardpoort voor websites en HTTP-verkeer.
+
+# Docker Compose
+
+Docker Compose is een hulpmiddel van Docker waarmee je meerdere containers tegelijk kan starten en beheren.
+
+Bij een gewone Dockerfile maak je meestal één container.
+Maar bij echte projecten heb je vaak meerdere onderdelen, bijvoorbeeld:
+
+* een website
+* een backend
+* een database
+
+In plaats van die containers één voor één manueel te starten, zet je alles samen in één bestand: docker-compose.yml.
+
+Daarna kan je alles starten met één commando:
+
+> **docker compose up**
+
+Docker Compose zorgt dan zelf voor:
+
+* containers aanmaken
+* netwerk tussen containers maken
+* poorten koppelen
+* instellingen doorgeven
+* services samen opstarten
+
+## Waarvoor wordt Docker Compose gebruikt?
+
+Docker Compose wordt vooral gebruikt bij projecten die uit meerdere onderdelen bestaan.
+
+Bijvoorbeeld:
+
+Een webshop kan bestaan uit:
+
+* een frontend waar de gebruiker op kijkt
+* een backend die de logica verwerkt
+* een database waarin gegevens opgeslagen worden
+
+Zonder Docker Compose moet je al die onderdelen apart starten.
+Met Docker Compose beschrijf je alles in één bestand waardoor het veel overzichtelijker wordt.
