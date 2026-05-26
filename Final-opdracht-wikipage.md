@@ -109,9 +109,9 @@ Open Docker Desktop.
 
 * Docker ps - Dit commando toont alle actieve containers.
 Het toont:
-> welke containers momenteel draaien
-> welke poorten gebruikt worden
-> de naam van de containers
+1. welke containers momenteel draaien
+1. welke poorten gebruikt worden
+1. de naam van de containers
 <img width="900" height="37" alt="image" src="https://github.com/user-attachments/assets/b6790aa0-cb03-472d-a645-19a22580fbf9" />
 
 * docker logs -f 'ContainerName' - Live logs bekijken van een container. (zonder -f toont het alles wat een container uitvoert of als het foutmeldingen geeft.
