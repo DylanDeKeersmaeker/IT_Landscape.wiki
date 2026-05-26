@@ -108,12 +108,17 @@ Open Docker Desktop.
 # Basis Dockercommando’s
 
 * Docker ps - Dit commando toont alle actieve containers.
+Het toont:
+* welke containers momenteel draaien
+* welke poorten gebruikt worden
+* de naam van de containers
 <img width="900" height="37" alt="image" src="https://github.com/user-attachments/assets/b6790aa0-cb03-472d-a645-19a22580fbf9" />
 
 * docker logs -f 'ContainerName' - Live logs bekijken van een container. (zonder -f toont het alles wat een container uitvoert of als het foutmeldingen geeft.
 <img width="1188" height="415" alt="image" src="https://github.com/user-attachments/assets/8dd7e277-8ec8-4248-99e3-4d353779cac2" />
 
 docker stop 'ContainerName' - Stopt een actieve container.
+Dit is een handig commando wanneer je een container niet meer nodig hebt.
 <img width="545" height="52" alt="image" src="https://github.com/user-attachments/assets/89368e4a-ddfe-4d34-975e-123862d2728e" />
 
 
