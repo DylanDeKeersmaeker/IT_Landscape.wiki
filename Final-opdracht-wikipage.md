@@ -113,4 +113,7 @@ Open Docker Desktop.
 * docker logs -f 'ContainerName' - Live logs bekijken van een container. (zonder -f toont het alles wat een container uitvoert of als het foutmeldingen geeft.
 <img width="1188" height="415" alt="image" src="https://github.com/user-attachments/assets/8dd7e277-8ec8-4248-99e3-4d353779cac2" />
 
+docker stop 'ContainerName' - Stopt een actieve container.
+<img width="545" height="52" alt="image" src="https://github.com/user-attachments/assets/89368e4a-ddfe-4d34-975e-123862d2728e" />
+
 
