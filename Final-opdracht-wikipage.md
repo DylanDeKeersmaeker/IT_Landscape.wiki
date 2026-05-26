@@ -110,5 +110,7 @@ Open Docker Desktop.
 * Docker ps - Dit commando toont alle actieve containers.
 <img width="900" height="37" alt="image" src="https://github.com/user-attachments/assets/b6790aa0-cb03-472d-a645-19a22580fbf9" />
 
-* docker logs mycontainer - Toont alles wat een container uitvoert of foutmeldingen geeft.
+* docker logs -f 'ContainerName' - Live logs bekijken van een container. (zonder -f toont het alles wat een container uitvoert of als het foutmeldingen geeft.
+<img width="1297" height="592" alt="image" src="https://github.com/user-attachments/assets/034f13c3-dd5c-431f-9470-40f88786f547" />
+
 
