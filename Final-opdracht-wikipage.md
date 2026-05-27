@@ -228,3 +228,78 @@ Hier worden poorten gekoppeld tussen jouw computer en de container.
 * 80 = poort binnen de container
 
 Dus wanneer je naar _**http://localhost:8080**_ gaat, kom je terecht op de website die draait binnen de container.
+
+
+# CMS: WordPress met Docker
+
+Voor deze opdracht heb ik gekozen voor WordPress.
+
+WordPress is een CMS waarmee je websites kan maken en beheren zonder dat je alles zelf vanaf nul moet programmeren. Je kan pagina’s aanmaken, thema’s installeren en plugins toevoegen via een dashboard.
+
+Ik heb WordPress gekozen omdat het veel gebruikt wordt, makkelijk te installeren is via Docker en geschikt is om een CV-pagina als website te maken.
+
+WordPress gebruikt PHP als programmeertaal en heeft een database nodig, meestal MySQL. In deze opdracht worden daarom twee containers gebruikt: één WordPress-container en één MySQL-container.
+
+## Projectmap aanmaken
+
+Ik heb eerst een aparte projectmap aangemaakt voor mijn CMS-opdracht.
+
+<img width="327" height="151" alt="image" src="https://github.com/user-attachments/assets/df313129-1053-427d-ba27-d33fe8b6665e" />
+
+In deze map staat het bestand `docker-compose.yml`. In dat bestand staat de configuratie om WordPress en MySQL via Docker op te starten.
+
+## Docker Compose configuratie
+
+Voor WordPress heb ik Docker Compose gebruikt. WordPress heeft namelijk een database nodig om pagina’s, gebruikers en instellingen op te slaan.
+
+Daarom gebruik ik twee containers:
+
+- `wordpress`: deze container draait de WordPress website
+- `database`: deze container draait MySQL
+
+De WordPress-container wordt bereikbaar via poort 8080 op mijn computer. De MySQL-container bewaart alle gegevens van de website.
+
+Hieronder staat mijn Docker Compose configuratie:
+
+<img width="387" height="586" alt="image" src="https://github.com/user-attachments/assets/ceb04462-8b4e-427e-9163-2b0fdf2d07b7" />
+
+## WordPress opstarten
+
+Ik heb WordPress gestart met het volgende commando:
+
+> docker compose up -d
+
+<img width="1467" height="243" alt="image" src="https://github.com/user-attachments/assets/bbc66800-ca6a-4924-9c3f-05805a14eaa3" />
+
+De optie -d betekent dat de containers op de achtergrond blijven draaien.
+
+Daarna heb ik gecontroleerd of de containers actief waren met:
+
+> docker ps
+
+<img width="1900" height="111" alt="image" src="https://github.com/user-attachments/assets/e8f2e492-5ba7-4ded-b03e-bb80c064592a" />
+
+Hierbij waren twee containers zichtbaar:
+
+* de WordPress-container
+* de MySQL-container
+
+## WordPress openen
+
+Na het starten van de containers kon ik WordPress openen via: http://localhost:8080.
+
+<img width="350" height="494" alt="image" src="https://github.com/user-attachments/assets/d38f87d4-0b08-4474-b2d3-f308b76f9d93" />
+
+Daarna verscheen de installatiepagina van WordPress.
+
+## WordPress installatie
+
+Tijdens de installatie heb ik een sitenaam, gebruikersnaam, wachtwoord en e-mailadres ingesteld.
+
+Als sitenaam heb ik gekozen voor `Dylan CV`, omdat ik mijn CMS gebruik om een websiteversie van mijn CV te maken.
+
+<img width="450" height="432" alt="image" src="https://github.com/user-attachments/assets/44d2b74a-88dc-405d-b69f-1f90cacaa7a8" />
+
+Na de installatie kwam ik terecht in het WordPress dashboard.
+
+<img width="900" height="416" alt="image" src="https://github.com/user-attachments/assets/38ec53f9-afd0-4a81-a2f3-fbb2801c90cf" />
