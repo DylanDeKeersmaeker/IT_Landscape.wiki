@@ -192,5 +192,39 @@ Een webshop kan bestaan uit:
 * een backend die de logica verwerkt
 * een database waarin gegevens opgeslagen worden
 
-Zonder Docker Compose moet je al die onderdelen apart starten.
-Met Docker Compose beschrijf je alles in één bestand waardoor het veel overzichtelijker wordt.
+Zonder Docker Compose moet je al die onderdelen apart starten. Met Docker Compose beschrijf je alles in één bestand waardoor het veel overzichtelijker wordt.
+
+## Voorbeeld van een Docker Compose bestand:
+
+<img width="217" height="106" alt="image" src="https://github.com/user-attachments/assets/17c95293-180b-4e74-84d1-ec1a6d47aa9f" />
+
+Uitleg van het bestand:
+
+**Services:**
+
+Hieronder komen alle containers die Docker Compose moet aanmaken.
+
+In dit voorbeeld is er maar één service: website
+
+**website:**
+
+Dit is de naam van de service/container. Die naam kan je zelf kiezen. Hier gebruik ik 'website' omdat de container een website toont.
+
+**build: .**
+
+Dit zegt tegen Docker Compose dat het de Dockerfile uit de huidige map moet gebruiken.
+
+De . betekent:
+
+“gebruik de huidige map”
+
+Docker gaat dus automatisch jouw Dockerfile lezen en daarmee een image bouwen.
+
+**ports: - "8080:80"**
+
+Hier worden poorten gekoppeld tussen jouw computer en de container.
+
+* 8080 = poort van jouw computer
+* 80 = poort binnen de container
+
+Dus wanneer je naar _**http://localhost:8080**_ gaat, kom je terecht op de website die draait binnen de container.
