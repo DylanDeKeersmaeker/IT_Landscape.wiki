@@ -315,16 +315,28 @@ Ik heb gekozen voor het thema `Astra`, omdat dit thema licht, modern en eenvoudi
 
 Dit toont ook een sterkte van WordPress: je kan via het dashboard snel het uiterlijk van je website aanpassen zonder zelf alles te programmeren.
 
-
 <img width="900" height="439" alt="image" src="https://github.com/user-attachments/assets/65d1c86b-822d-4892-ae97-b067fe350504" />
+
+## CV-pagina opbouwen met WordPress blocks
+
+Om mijn CV-pagina overzichtelijker en professioneler te maken heb ik gebruik gemaakt van verschillende WordPress blocks.
+
+Ik heb onder andere een profielfoto toegevoegd met behulp van het `Image` block in WordPress. Hierdoor kon ik eenvoudig een afbeelding uploaden en correct plaatsen binnen de layout van mijn pagina.
+
+Dit toont een sterkte van WordPress, omdat media zoals afbeeldingen gemakkelijk toegevoegd en aangepast kunnen worden zonder zelf HTML of CSS te schrijven.
 
 <img width="767" height="357" alt="image" src="https://github.com/user-attachments/assets/eb0fe32a-2b19-4322-a9c9-9209427f13d7" />
 
+Daarnaast heb ik de pagina opgesplitst in meerdere kolommen en secties om een duidelijkere structuur te creëren.
+
+Ik heb ook gebruik gemaakt van `Stack` blocks zodat onderdelen zoals titels en tekst mooi samen blijven staan. Hierdoor blijft de layout consistenter en beter leesbaar, zowel op desktop als op kleinere schermen.
+
 <img width="1621" height="787" alt="image" src="https://github.com/user-attachments/assets/1beafe43-f89f-4910-8bd0-8a7ffd8511c6" />
 
-### Eindresultaat — bovenste deel
+## Eindresultaat — bovenste deel cv
 
 <img width="1132" height="405" alt="image" src="https://github.com/user-attachments/assets/1180b246-d52d-47ee-90eb-b51cb07fd07c" />
 
-### Eindresultaat — onderste deel
+## Eindresultaat — onderste deel cv
 
+<img width="676" height="737" alt="image" src="https://github.com/user-attachments/assets/fea38a46-79a9-4cc5-b4a7-851e9bc3898a" />
