@@ -325,17 +325,17 @@ Ik heb onder andere een profielfoto toegevoegd met behulp van het `Image` block 
 
 Dit toont een sterkte van WordPress, omdat media zoals afbeeldingen gemakkelijk toegevoegd en aangepast kunnen worden zonder zelf HTML of CSS te schrijven.
 
-<img width="767" height="357" alt="image" src="https://github.com/user-attachments/assets/eb0fe32a-2b19-4322-a9c9-9209427f13d7" />
+<img width="671" height="326" alt="Schermafbeelding 2026-05-28 192014" src="https://github.com/user-attachments/assets/a279df67-c6b6-4876-81cf-daa438e54aa0" />
 
 Daarnaast heb ik de pagina opgesplitst in meerdere kolommen en secties om een duidelijkere structuur te creëren.
 
 Ik heb ook gebruik gemaakt van `Stack` blocks zodat onderdelen zoals titels en tekst mooi samen blijven staan. Hierdoor blijft de layout consistenter en beter leesbaar, zowel op desktop als op kleinere schermen.
 
-<img width="1621" height="787" alt="image" src="https://github.com/user-attachments/assets/1beafe43-f89f-4910-8bd0-8a7ffd8511c6" />
+<img width="1000" height="551" alt="image" src="https://github.com/user-attachments/assets/1beafe43-f89f-4910-8bd0-8a7ffd8511c6" />
 
 ## Eindresultaat — bovenste deel cv
 
-<img width="1132" height="405" alt="image" src="https://github.com/user-attachments/assets/1180b246-d52d-47ee-90eb-b51cb07fd07c" />
+<img width="1052" height="352" alt="image" src="https://github.com/user-attachments/assets/8a0cf4be-c341-4dea-b620-2fe915e01fec" />
 
 ## Eindresultaat — onderste deel cv
 
