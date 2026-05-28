@@ -318,5 +318,13 @@ Dit toont ook een sterkte van WordPress: je kan via het dashboard snel het uiter
 
 <img width="900" height="439" alt="image" src="https://github.com/user-attachments/assets/65d1c86b-822d-4892-ae97-b067fe350504" />
 
+<img width="767" height="357" alt="image" src="https://github.com/user-attachments/assets/eb0fe32a-2b19-4322-a9c9-9209427f13d7" />
 
+<img width="1621" height="787" alt="image" src="https://github.com/user-attachments/assets/1beafe43-f89f-4910-8bd0-8a7ffd8511c6" />
+
+### Eindresultaat — bovenste deel
+
+<img width="1132" height="405" alt="image" src="https://github.com/user-attachments/assets/1180b246-d52d-47ee-90eb-b51cb07fd07c" />
+
+### Eindresultaat — onderste deel
 
