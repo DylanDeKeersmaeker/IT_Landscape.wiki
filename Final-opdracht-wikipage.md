@@ -230,6 +230,9 @@ Hier worden poorten gekoppeld tussen jouw computer en de container.
 Dus wanneer je naar _**http://localhost:8080**_ gaat, kom je terecht op de website die draait binnen de container.
 
 
+
+<img width="1367" height="250" alt="ChatGPT Image 28 mei 2026, 23_50_40" src="https://github.com/user-attachments/assets/95e1fd65-3252-45e6-aec5-0b292002fe98" />
+
 # CMS: WordPress met Docker
 
 Voor deze opdracht heb ik gekozen voor WordPress.
