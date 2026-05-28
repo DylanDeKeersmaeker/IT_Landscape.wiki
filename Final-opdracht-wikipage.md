@@ -344,6 +344,7 @@ Ik heb ook gebruik gemaakt van `Stack` blocks zodat onderdelen zoals titels en t
 
 <img width="676" height="737" alt="image" src="https://github.com/user-attachments/assets/fea38a46-79a9-4cc5-b4a7-851e9bc3898a" />
 
+<img width="1367" height="250" alt="MongoDB_banner" src="https://github.com/user-attachments/assets/de2862d0-97b8-47b9-a158-4fcb00288061" />
 
 # MongoDB
 
