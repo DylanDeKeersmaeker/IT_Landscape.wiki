@@ -303,3 +303,20 @@ Als sitenaam heb ik gekozen voor `Dylan CV`, omdat ik mijn CMS gebruik om een we
 Na de installatie kwam ik terecht in het WordPress dashboard.
 
 <img width="900" height="416" alt="image" src="https://github.com/user-attachments/assets/38ec53f9-afd0-4a81-a2f3-fbb2801c90cf" />
+
+
+## Custom thema toevoegen
+
+Om mijn CV-pagina er beter te laten uitzien heb ik een extra thema geïnstalleerd.
+
+<img width="900" height="439" alt="image" src="https://github.com/user-attachments/assets/0041c690-1ea4-4313-90ca-dbf09089d860" />
+
+Ik heb gekozen voor het thema `Astra`, omdat dit thema licht, modern en eenvoudig aan te passen is.
+
+Dit toont ook een sterkte van WordPress: je kan via het dashboard snel het uiterlijk van je website aanpassen zonder zelf alles te programmeren.
+
+
+<img width="900" height="439" alt="image" src="https://github.com/user-attachments/assets/65d1c86b-822d-4892-ae97-b067fe350504" />
+
+
+
