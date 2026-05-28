@@ -343,3 +343,21 @@ Ik heb ook gebruik gemaakt van `Stack` blocks zodat onderdelen zoals titels en t
 ## Eindresultaat — onderste deel cv
 
 <img width="676" height="737" alt="image" src="https://github.com/user-attachments/assets/fea38a46-79a9-4cc5-b4a7-851e9bc3898a" />
+
+
+# MongoDB
+
+<img width="458" height="630" alt="image" src="https://github.com/user-attachments/assets/c5b05559-9108-42ff-886a-bf5b5f67891b" />
+
+<img width="1911" height="218" alt="image" src="https://github.com/user-attachments/assets/e7654ac8-457c-4b72-b374-9e7f4143c2ae" />
+
+<img width="1883" height="137" alt="image" src="https://github.com/user-attachments/assets/36767123-f73a-462e-acd4-68c0c8356f5a" />
+
+<img width="1012" height="852" alt="image" src="https://github.com/user-attachments/assets/00463799-1683-4cea-8a5b-3e25732452fa" />
+
+<img width="971" height="482" alt="image" src="https://github.com/user-attachments/assets/10cf4b0e-c652-470d-8269-f80a3646d0f2" />
+
+<img width="496" height="405" alt="image" src="https://github.com/user-attachments/assets/a6e4a476-0764-414c-ad5f-7294405cf40f" />
+
+<img width="963" height="460" alt="image" src="https://github.com/user-attachments/assets/f955dce1-6218-4e75-88ef-5e302736632b" />
+
