@@ -521,21 +521,107 @@ Voor deze opdracht gebruik ik één MongoDB-container omdat dit voldoende is voo
 
 # CI/CD Pipeline met GitHub Actions
 
-<img width="871" height="128" alt="image" src="https://github.com/user-attachments/assets/6abac7b3-e86a-4de8-bd29-28a5b948683c" />
+### Wat is CI/CD?
+
+CI/CD staat voor Continuous Integration en Continuous Deployment.
+
+Continuous Integration betekent dat code automatisch gecontroleerd, gebouwd of getest wordt wanneer wijzigingen naar een repository worden gepusht.
+
+Continuous Deployment betekent dat een nieuwe versie van een applicatie automatisch gebouwd en gepubliceerd wordt nadat de pipeline succesvol uitgevoerd is.
+
+Door CI/CD te gebruiken wordt het ontwikkelproces sneller, betrouwbaarder en minder foutgevoelig.
+
+### Voordelen van CI/CD
+
+* Automatisering van repetitieve taken
+* Snellere oplevering van nieuwe versies
+* Minder menselijke fouten
+* Duidelijk overzicht van builds en deployments
+* Eenvoudig samenwerken binnen een team
+
+### Applicatie aanmaken
+
+Voor deze opdracht heb ik een eenvoudige webapplicatie gemaakt bestaande uit een HTML-bestand en een Dockerfile.
+
+De HTML-pagina wordt later automatisch verpakt in een Docker image via GitHub Actions.
 
 <img width="870" height="377" alt="image" src="https://github.com/user-attachments/assets/d427509a-00d1-4818-8af3-64a1228e7918" />
 
+### Dockerfile
+
+Om van mijn applicatie een Docker image te maken heb ik een Dockerfile aangemaakt.
+
+Deze Dockerfile gebruikt NGINX als basisimage en kopieert mijn HTML-pagina naar de standaard webmap van NGINX.
+
 <img width="655" height="161" alt="image" src="https://github.com/user-attachments/assets/b9a89325-8c25-4c27-baff-e91c22ac881c" />
+
+### Code publiceren naar GitHub
+
+Nadat de applicatie klaar was heb ik de bestanden gepubliceerd naar een GitHub repository.
+
+Vanuit deze repository zal GitHub Actions later automatisch de Docker image bouwen en publiceren.
 
 <img width="898" height="517" alt="image" src="https://github.com/user-attachments/assets/e8d2d852-f95b-4195-88f5-4dd98e7a256d" />
 
+### GitHub Actions Workflow
+
+Om het buildproces te automatiseren heb ik een GitHub Actions workflow aangemaakt.
+
+De workflow bevindt zich in:
+
+.github/workflows/docker-publish.yml
+
+Wanneer er een wijziging naar de main-branch wordt gepusht, start deze workflow automatisch.
+
+De workflow:
+
+1. Haalt de code op uit de repository
+1. Logt in op GitHub Container Registry (GHCR)
+1. Bouwt een Docker image
+1. Publiceert deze image automatisch naar GitHub Packages
+
 <img width="731" height="688" alt="image" src="https://github.com/user-attachments/assets/a239d423-cff3-499f-b069-bea1ac286153" />
+
+### Eerste uitvoering van de pipeline
+
+Na het pushen van de workflow werd GitHub Actions automatisch gestart.
+
+De workflow bouwde succesvol een Docker image en publiceerde deze naar GitHub Packages.
+
+De succesvolle uitvoering is zichtbaar aan de groene status in GitHub Actions.
 
 <img width="1300" height="406" alt="image" src="https://github.com/user-attachments/assets/9c5c45cd-b9b2-4276-996e-4ba69cfb92c2" />
 
+### Docker image gepubliceerd naar GitHub Packages
+
+Na een succesvolle workflow werd automatisch een Docker image aangemaakt en gepubliceerd naar GitHub Packages.
+
+Hierdoor is de image beschikbaar buiten mijn lokale computer en kan deze later opnieuw gebruikt worden.
+
 <img width="937" height="610" alt="image" src="https://github.com/user-attachments/assets/815d68c3-330a-4b05-b211-47aeee4036d8" />
+
+### Wijziging aan de applicatie
+
+Om te testen of de pipeline automatisch opnieuw uitgevoerd wordt, heb ik een wijziging gemaakt aan het bestand index.html.
+
+Deze wijziging werd daarna opnieuw naar GitHub gepusht.
 
 <img width="678" height="387" alt="image" src="https://github.com/user-attachments/assets/6396b5aa-49b8-4c54-a97f-d173f2ec223c" />
 
+### Automatische heruitvoering van de pipeline
+
+Na het pushen van de wijziging werd GitHub Actions automatisch opnieuw gestart.
+
+Er werd een nieuwe workflow uitgevoerd en een nieuwe versie van de Docker image gepubliceerd.
+
+Dit toont aan dat de CI/CD pipeline correct reageert op wijzigingen in de repository.
+
 <img width="1230" height="311" alt="image" src="https://github.com/user-attachments/assets/c3c3696a-66de-493e-b243-9f8b3c1754d3" />
 
+Conclusie
+
+Met behulp van GitHub Actions heb ik een eenvoudige CI/CD pipeline opgezet.
+
+Wanneer bestanden in de repository aangepast worden, wordt automatisch een nieuwe Docker image gebouwd en gepubliceerd naar GitHub Packages.
+
+Hierdoor verloopt het build- en publicatieproces volledig automatisch, wat tijd bespaart en de kans op fouten vermindert.
