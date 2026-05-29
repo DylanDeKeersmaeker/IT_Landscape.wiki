@@ -54,11 +54,7 @@ Een backendproject kan lokaal perfect werken op jouw laptop, maar totaal crashen
 
 ## Historische context
 
-Containers bestonden eigenlijk al langer in Linux, maar ze waren vroeger vrij moeilijk om mee te werken.
-
-In 2013 heeft Docker dat veel eenvoudiger gemaakt. Daardoor begon bijna iedereen in softwareontwikkeling Docker te gebruiken.
-
-Voor Docker gebruikten bedrijven vaak volledige virtuele machines.
+Containers bestonden eigenlijk al langer in Linux, maar ze waren vroeger vrij moeilijk om mee te werken. In 2013 heeft Docker dat veel eenvoudiger gemaakt. Daardoor begon bijna iedereen in softwareontwikkeling Docker te gebruiken. Voor Docker gebruikten bedrijven vaak volledige virtuele machines.
 
 Dat werkte wel, maar had nadelen:
 
@@ -110,7 +106,7 @@ Open Docker Desktop.
 
 ## Basis Dockercommando’s
 
-> **Docker ps**
+```Docker ps```
 
 Dit commando toont alle actieve containers.
 Het toont:
@@ -121,7 +117,7 @@ Het toont:
 
 ***
 
-> **docker logs -f 'ContainerName'**
+```docker logs -f 'ContainerName'```
 
 Dit commando toont de live logs van een container.
 
@@ -129,7 +125,7 @@ Dit commando toont de live logs van een container.
 
 ***
 
-> **docker stop 'ContainerName'**
+```docker stop 'ContainerName'```
 
 Dit commando stopt een actieve container.
 Dit is een handig commando wanneer je een container niet meer nodig hebt.
@@ -158,7 +154,8 @@ Hierin staat:
 
 * EXPOSE 80 - Geeft aan dat de container poort 80 gebruikt. Poort 80 is de standaardpoort voor websites en HTTP-verkeer.
 
-## Docker Compose
+# Docker Compose
+## Wat is Docker Compose?
 
 Docker Compose is een hulpmiddel van Docker waarmee je meerdere containers tegelijk kan starten en beheren.
 
@@ -173,7 +170,7 @@ In plaats van die containers één voor één manueel te starten, zet je alles s
 
 Daarna kan je alles starten met één commando:
 
-> docker compose up
+```docker compose up```
 
 Docker Compose zorgt dan zelf voor:
 
@@ -183,7 +180,7 @@ Docker Compose zorgt dan zelf voor:
 * instellingen doorgeven
 * services samen opstarten
 
-### Waarvoor wordt Docker Compose gebruikt?
+## Waarvoor wordt Docker Compose gebruikt?
 
 Docker Compose wordt vooral gebruikt bij projecten die uit meerdere onderdelen bestaan.
 
@@ -197,11 +194,11 @@ Een webshop kan bestaan uit:
 
 Zonder Docker Compose moet je al die onderdelen apart starten. Met Docker Compose beschrijf je alles in één bestand waardoor het veel overzichtelijker wordt.
 
-### Voorbeeld van een Docker Compose bestand:
+## Voorbeeld van een Docker Compose bestand:
 
 <img width="217" height="106" alt="image" src="https://github.com/user-attachments/assets/17c95293-180b-4e74-84d1-ec1a6d47aa9f" />
 
-Uitleg van het bestand:
+## Uitleg van het bestand:
 
 **Services:**
 
@@ -217,9 +214,7 @@ Dit is de naam van de service/container. Die naam kan je zelf kiezen. Hier gebru
 
 Dit zegt tegen Docker Compose dat het de Dockerfile uit de huidige map moet gebruiken.
 
-De . betekent:
-
-“gebruik de huidige map”
+De . betekent: “gebruik de huidige map”
 
 Docker gaat dus automatisch jouw Dockerfile lezen en daarmee een image bouwen.
 
@@ -237,7 +232,7 @@ Dus wanneer je naar _**http://localhost:8080**_ gaat, kom je terecht op de websi
 <img width="1367" height="250" alt="CMS banner" src="https://github.com/user-attachments/assets/e8fe8fea-9869-4c1b-88e9-814e2fdf3e09" />
 
 # CMS: WordPress met Docker
-
+## Inleiding tot wordpress
 Voor deze opdracht heb ik gekozen voor WordPress.
 
 WordPress is een CMS waarmee je websites kan maken en beheren zonder dat je alles zelf vanaf nul moet programmeren. Je kan pagina’s aanmaken, thema’s installeren en plugins toevoegen via een dashboard.
@@ -273,7 +268,7 @@ Hieronder staat mijn Docker Compose configuratie:
 
 Ik heb WordPress gestart met het volgende commando:
 
-> docker compose up -d
+```docker compose up -d```
 
 <img width="1467" height="243" alt="image" src="https://github.com/user-attachments/assets/bbc66800-ca6a-4924-9c3f-05805a14eaa3" />
 
@@ -281,7 +276,7 @@ De optie -d betekent dat de containers op de achtergrond blijven draaien.
 
 Daarna heb ik gecontroleerd of de containers actief waren met:
 
-> docker ps
+```docker ps```
 
 <img width="1900" height="111" alt="image" src="https://github.com/user-attachments/assets/e8f2e492-5ba7-4ded-b03e-bb80c064592a" />
 
@@ -348,6 +343,7 @@ Ik heb ook gebruik gemaakt van `Stack` blocks zodat onderdelen zoals titels en t
 <img width="676" height="737" alt="image" src="https://github.com/user-attachments/assets/fea38a46-79a9-4cc5-b4a7-851e9bc3898a" />
 
 
+
 <img width="1367" height="250" alt="mongoDB banner" src="https://github.com/user-attachments/assets/aa93d413-89ca-453a-b224-f83ad79dc662" />
 
 # MongoDB met Docker Compose
@@ -360,7 +356,7 @@ Die documenten lijken sterk op JSON. Daardoor voelt MongoDB natuurlijker aan bij
 
 Een voorbeeld van een MongoDB-document:
 
-```json
+```
 {
   "naam": "Dylan De Keersmaeker",
   "opleiding": "Graduaat Programmeren",
@@ -368,7 +364,7 @@ Een voorbeeld van een MongoDB-document:
 }
 ```
 
-### Voordelen van een NoSQL database
+## Voordelen van een NoSQL database
 
 MongoDB heeft verschillende voordelen:
 
@@ -381,7 +377,7 @@ MongoDB heeft verschillende voordelen:
 
 Bij een relationele database moet de structuur vaak vooraf heel duidelijk vastliggen. Bij MongoDB is dat flexibeler, omdat documenten niet allemaal exact dezelfde structuur moeten hebben.
 
-### Praktische toepassingen van MongoDB
+## Praktische toepassingen van MongoDB
 
 MongoDB wordt vaak gebruikt voor:
 
@@ -401,29 +397,29 @@ Daarnaast heb ik ook mongo-express toegevoegd. Dit is een webinterface waarmee j
 
 Mijn setup bestaat uit twee containers:
 
-mongodb: de MongoDB database
+- `mongodb`: de MongoDB database
 
-mongo-express: beheersoftware voor MongoDB
+- `mongo-express`: beheersoftware voor MongoDB
 
 <img width="458" height="630" alt="image" src="https://github.com/user-attachments/assets/c5b05559-9108-42ff-886a-bf5b5f67891b" />
 
-### MongoDB starten
+## MongoDB starten
 
 Ik heb de containers gestart met:
 
-> docker compose up -d _(zie afbeelding 1 hieronder)_
+```docker compose up -d _(zie afbeelding 1 hieronder)_```
 
 De optie -d zorgt ervoor dat de containers op de achtergrond blijven draaien.
 
 Daarna heb ik gecontroleerd of beide containers actief waren met:
 
-> docker ps _(zie afbeelding 2 hieronder)_
+```docker ps _(zie afbeelding 2 hieronder)_```
 
 <img width="1911" height="218" alt="image" src="https://github.com/user-attachments/assets/e7654ac8-457c-4b72-b374-9e7f4143c2ae" />
 
 <img width="1883" height="137" alt="image" src="https://github.com/user-attachments/assets/36767123-f73a-462e-acd4-68c0c8356f5a" />
 
-### MongoDB beheren met mongo-express
+## MongoDB beheren met mongo-express
 
 Na het starten van de containers kon ik mongo-express openen via: http://localhost:8081
 
@@ -437,47 +433,47 @@ Daarin heb ik een collection aangemaakt: studenten
 
 <img width="971" height="482" alt="image" src="https://github.com/user-attachments/assets/10cf4b0e-c652-470d-8269-f80a3646d0f2" />
 
-Daarna heb ik een document toegevoegd met informatie over mezelf (zie screenshot hieronder).
+Daarna heb ik een document toegevoegd met informatie over mezelf (zie screenshots hieronder).
 
 <img width="496" height="405" alt="image" src="https://github.com/user-attachments/assets/a6e4a476-0764-414c-ad5f-7294405cf40f" />
 
 <img width="960" height="297" alt="image" src="https://github.com/user-attachments/assets/7431c87f-486b-4ed6-b0cf-5b83059c57f2" />
 
-### MongoDB beheren via Dockercommando’s
+## MongoDB beheren via Dockercommando’s
 
 Ik heb ook enkele Dockercommando’s gebruikt om mijn MongoDB-container te beheren.
 
 Actieve containers bekijken:
 
-> docker ps
+```docker ps```
 
 Container stoppen:
 
-> docker stop mongodb_container
+```docker stop mongodb_container```
 
 Container opnieuw starten:
 
-> docker start mongodb_container
+```docker start mongodb_container```
 
 MongoDB shell openen:
 
-> docker exec -it mongodb_container mongosh -u admin -p admin123
+```docker exec -it mongodb_container mongosh -u admin -p admin123```
 
 In de MongoDB shell kan ik dan bijvoorbeeld databases en collections bekijken:
 
-> show dbs
-> use schooldb
-> show collections
-> db.studenten.find()
+```show dbs
+use schooldb
+show collections
+db.studenten.find()```
 
 <img width="1886" height="950" alt="image" src="https://github.com/user-attachments/assets/89f1bd30-31d3-4167-8e78-0694e4481ea9" />
 
-### Persistente opslag met Docker volumes
+## Persistente opslag met Docker volumes
 
 In mijn Docker Compose bestand gebruik ik een volume:
 
-> volumes:
->   - mongo_data:/data/db
+```volumes:
+    - mongo_data:/data/db```
 
 Dit volume zorgt ervoor dat de data van MongoDB bewaard blijft, ook wanneer de container gestopt of opnieuw aangemaakt wordt.
 
@@ -485,35 +481,35 @@ Zonder volume zou de data verloren kunnen gaan wanneer de container verwijderd w
 
 Ik kan de volumes bekijken met:
 
-> docker volume ls
+```docker volume ls```
 
 <img width="1062" height="162" alt="image" src="https://github.com/user-attachments/assets/4ee29a11-0183-46e5-98d2-b1369d18ed4e" />
 
 Belangrijk: wanneer je dit commando gebruikt blijven volumes behouden:
 
-> docker compose down
+```docker compose down```
 
 Maar wanneer je dit gebruikt worden volumes verwijderd:
 
-> docker compose down -v
+```docker compose down -v```
 
 Daarom moet je voorzichtig zijn met -v want daarmee kan je ook je databasegegevens verwijderen.
 
-### Back-up maken
+## Back-up maken
 
 Voor beheer is het ook belangrijk dat er een back-up gemaakt kan worden.
 
-Ik heb een back-up gemaakt met mongodump.
+Ik heb een back-up gemaakt met mongodump met dit commando:
 
-> docker exec mongodb_container mongodump --username admin --password admin123 --authenticationDatabase admin --db schooldb --archive=/tmp/schooldb.archive
+```docker exec mongodb_container mongodump --username admin --password admin123 --authenticationDatabase admin --db schooldb --archive=/tmp/schooldb.archive```
 
 Daarna heb ik de back-up uit de container gekopieerd naar mijn computer:
 
-> docker cp mongodb_container:/tmp/schooldb.archive ./schooldb.archive
+```docker cp mongodb_container:/tmp/schooldb.archive ./schooldb.archive```
 
 <img width="1893" height="272" alt="image" src="https://github.com/user-attachments/assets/703ef701-317a-495c-9eb2-b15dfeb41289" />
 
-### Schaalbaarheid
+## Schaalbaarheid
 
 MongoDB is geschikt voor schaalbare toepassingen. Bij grotere projecten kan MongoDB gebruikt worden met replica sets of sharding.
 
@@ -529,7 +525,7 @@ Voor deze opdracht gebruik ik één MongoDB-container omdat dit voldoende is voo
 
 # CI/CD Pipeline met GitHub Actions
 
-### Wat is CI/CD?
+## Wat is CI/CD?
 
 CI/CD staat voor Continuous Integration en Continuous Deployment. Continuous Integration betekent dat code automatisch gecontroleerd, gebouwd of getest wordt wanneer wijzigingen naar een repository worden gepusht. Continuous Deployment betekent dat een nieuwe versie van een applicatie automatisch gebouwd en gepubliceerd wordt nadat de pipeline succesvol uitgevoerd is. Door CI/CD te gebruiken wordt het ontwikkelproces sneller, betrouwbaarder en minder foutgevoelig.
 
