@@ -231,7 +231,7 @@ Dus wanneer je naar _**http://localhost:8080**_ gaat, kom je terecht op de websi
 
 
 
-<img width="1367" height="250" alt="ChatGPT Image 28 mei 2026, 23_50_40" src="https://github.com/user-attachments/assets/95e1fd65-3252-45e6-aec5-0b292002fe98" />
+<img width="1367" height="250" alt="CMS banner" src="https://github.com/user-attachments/assets/e8fe8fea-9869-4c1b-88e9-814e2fdf3e09" />
 
 # CMS: WordPress met Docker
 
@@ -344,7 +344,8 @@ Ik heb ook gebruik gemaakt van `Stack` blocks zodat onderdelen zoals titels en t
 
 <img width="676" height="737" alt="image" src="https://github.com/user-attachments/assets/fea38a46-79a9-4cc5-b4a7-851e9bc3898a" />
 
-<img width="1367" height="250" alt="MongoDB_banner" src="https://github.com/user-attachments/assets/de2862d0-97b8-47b9-a158-4fcb00288061" />
+
+<img width="1367" height="250" alt="mongoDB banner" src="https://github.com/user-attachments/assets/aa93d413-89ca-453a-b224-f83ad79dc662" />
 
 # MongoDB met Docker Compose
 
@@ -519,17 +520,15 @@ Sharding verdeelt data over meerdere servers waardoor MongoDB beter kan omgaan m
 
 Voor deze opdracht gebruik ik één MongoDB-container omdat dit voldoende is voor een lokale demo.
 
+
+
+<img width="1367" height="250" alt="CI CD banner" src="https://github.com/user-attachments/assets/5c46f88c-1558-4f99-a19b-67028df2d227" />
+
 # CI/CD Pipeline met GitHub Actions
 
 ### Wat is CI/CD?
 
-CI/CD staat voor Continuous Integration en Continuous Deployment.
-
-Continuous Integration betekent dat code automatisch gecontroleerd, gebouwd of getest wordt wanneer wijzigingen naar een repository worden gepusht.
-
-Continuous Deployment betekent dat een nieuwe versie van een applicatie automatisch gebouwd en gepubliceerd wordt nadat de pipeline succesvol uitgevoerd is.
-
-Door CI/CD te gebruiken wordt het ontwikkelproces sneller, betrouwbaarder en minder foutgevoelig.
+CI/CD staat voor Continuous Integration en Continuous Deployment. Continuous Integration betekent dat code automatisch gecontroleerd, gebouwd of getest wordt wanneer wijzigingen naar een repository worden gepusht. Continuous Deployment betekent dat een nieuwe versie van een applicatie automatisch gebouwd en gepubliceerd wordt nadat de pipeline succesvol uitgevoerd is. Door CI/CD te gebruiken wordt het ontwikkelproces sneller, betrouwbaarder en minder foutgevoelig.
 
 ### Voordelen van CI/CD
 
