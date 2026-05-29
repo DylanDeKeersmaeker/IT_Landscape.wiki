@@ -617,7 +617,7 @@ Dit toont aan dat de CI/CD pipeline correct reageert op wijzigingen in de reposi
 
 <img width="1230" height="311" alt="image" src="https://github.com/user-attachments/assets/c3c3696a-66de-493e-b243-9f8b3c1754d3" />
 
-Conclusie
+### Conclusie
 
 Met behulp van GitHub Actions heb ik een eenvoudige CI/CD pipeline opgezet.
 
