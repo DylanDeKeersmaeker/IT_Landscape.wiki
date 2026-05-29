@@ -518,3 +518,24 @@ Replica sets zorgen voor meerdere kopieën van de database waardoor de database 
 Sharding verdeelt data over meerdere servers waardoor MongoDB beter kan omgaan met grote hoeveelheden data.
 
 Voor deze opdracht gebruik ik één MongoDB-container omdat dit voldoende is voor een lokale demo.
+
+# CI/CD Pipeline met GitHub Actions
+
+<img width="871" height="128" alt="image" src="https://github.com/user-attachments/assets/6abac7b3-e86a-4de8-bd29-28a5b948683c" />
+
+<img width="870" height="377" alt="image" src="https://github.com/user-attachments/assets/d427509a-00d1-4818-8af3-64a1228e7918" />
+
+<img width="655" height="161" alt="image" src="https://github.com/user-attachments/assets/b9a89325-8c25-4c27-baff-e91c22ac881c" />
+
+<img width="898" height="517" alt="image" src="https://github.com/user-attachments/assets/e8d2d852-f95b-4195-88f5-4dd98e7a256d" />
+
+<img width="731" height="688" alt="image" src="https://github.com/user-attachments/assets/a239d423-cff3-499f-b069-bea1ac286153" />
+
+<img width="1300" height="406" alt="image" src="https://github.com/user-attachments/assets/9c5c45cd-b9b2-4276-996e-4ba69cfb92c2" />
+
+<img width="937" height="610" alt="image" src="https://github.com/user-attachments/assets/815d68c3-330a-4b05-b211-47aeee4036d8" />
+
+<img width="678" height="387" alt="image" src="https://github.com/user-attachments/assets/6396b5aa-49b8-4c54-a97f-d173f2ec223c" />
+
+<img width="1230" height="311" alt="image" src="https://github.com/user-attachments/assets/c3c3696a-66de-493e-b243-9f8b3c1754d3" />
+
