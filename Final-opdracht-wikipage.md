@@ -516,5 +516,3 @@ Replica sets zorgen voor meerdere kopieën van de database waardoor de database 
 Sharding verdeelt data over meerdere servers waardoor MongoDB beter kan omgaan met grote hoeveelheden data.
 
 Voor deze opdracht gebruik ik één MongoDB-container omdat dit voldoende is voor een lokale demo.
-
-<img width="963" height="460" alt="image" src="https://github.com/user-attachments/assets/f955dce1-6218-4e75-88ef-5e302736632b" />
