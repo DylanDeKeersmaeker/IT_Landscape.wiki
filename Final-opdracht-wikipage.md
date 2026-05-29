@@ -364,3 +364,5 @@ Ik heb ook gebruik gemaakt van `Stack` blocks zodat onderdelen zoals titels en t
 
 <img width="1886" height="950" alt="image" src="https://github.com/user-attachments/assets/89f1bd30-31d3-4167-8e78-0694e4481ea9" />
 
+<img width="1893" height="272" alt="image" src="https://github.com/user-attachments/assets/703ef701-317a-495c-9eb2-b15dfeb41289" />
+
