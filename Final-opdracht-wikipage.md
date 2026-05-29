@@ -346,23 +346,175 @@ Ik heb ook gebruik gemaakt van `Stack` blocks zodat onderdelen zoals titels en t
 
 <img width="1367" height="250" alt="MongoDB_banner" src="https://github.com/user-attachments/assets/de2862d0-97b8-47b9-a158-4fcb00288061" />
 
-# MongoDB
+# MongoDB met Docker Compose
+
+## Inleiding tot MongoDB
+
+MongoDB is een NoSQL database. In tegenstelling tot een klassieke relationele database werkt MongoDB niet met tabellen en rijen, maar met documenten.
+
+Die documenten lijken sterk op JSON. Daardoor voelt MongoDB natuurlijker aan bij moderne webapplicaties, omdat veel applicaties ook met JSON-data werken.
+
+Een voorbeeld van een MongoDB-document:
+
+```json
+{
+  "naam": "Dylan De Keersmaeker",
+  "opleiding": "Graduaat Programmeren",
+  "vaardigheden": ["Docker", "MongoDB", "GitHub"]
+}
+```
+
+### Voordelen van een NoSQL database
+
+MongoDB heeft verschillende voordelen:
+
+* flexibel datamodel
+* geschikt voor JSON-achtige data
+* makkelijk uitbreidbaar
+* handig voor moderne webapplicaties
+* goed bruikbaar bij grote hoeveelheden data
+* schaalbaar over meerdere servers
+
+Bij een relationele database moet de structuur vaak vooraf heel duidelijk vastliggen. Bij MongoDB is dat flexibeler, omdat documenten niet allemaal exact dezelfde structuur moeten hebben.
+
+### Praktische toepassingen van MongoDB
+
+MongoDB wordt vaak gebruikt voor:
+
+* webapplicaties
+* gebruikersprofielen
+* productcatalogussen
+* logs
+* dashboards
+* mobiele applicaties
+* applicaties met snel veranderende data
+
+## Installatie via Docker Compose
+
+Voor deze opdracht heb ik MongoDB gestart met Docker Compose.
+
+Daarnaast heb ik ook mongo-express toegevoegd. Dit is een webinterface waarmee je MongoDB kan beheren via de browser.
+
+Mijn setup bestaat uit twee containers:
+
+mongodb: de MongoDB database
+
+mongo-express: beheersoftware voor MongoDB
 
 <img width="458" height="630" alt="image" src="https://github.com/user-attachments/assets/c5b05559-9108-42ff-886a-bf5b5f67891b" />
+
+### MongoDB starten
+
+Ik heb de containers gestart met:
+
+> docker compose up -d _(zie afbeelding 1 hieronder)_
+
+De optie -d zorgt ervoor dat de containers op de achtergrond blijven draaien.
+
+Daarna heb ik gecontroleerd of beide containers actief waren met:
+
+> docker ps _(zie afbeelding 2 hieronder)_
 
 <img width="1911" height="218" alt="image" src="https://github.com/user-attachments/assets/e7654ac8-457c-4b72-b374-9e7f4143c2ae" />
 
 <img width="1883" height="137" alt="image" src="https://github.com/user-attachments/assets/36767123-f73a-462e-acd4-68c0c8356f5a" />
 
+### MongoDB beheren met mongo-express
+
+Na het starten van de containers kon ik mongo-express openen via: http://localhost:8081
+
+Daarna kon ik inloggen met de ingestelde gebruikersnaam en wachtwoord.
+
 <img width="1012" height="852" alt="image" src="https://github.com/user-attachments/assets/00463799-1683-4cea-8a5b-3e25732452fa" />
+
+Via mongo-express heb ik een database aangemaakt met de naam: schooldb
+
+Daarin heb ik een collection aangemaakt: studenten
 
 <img width="971" height="482" alt="image" src="https://github.com/user-attachments/assets/10cf4b0e-c652-470d-8269-f80a3646d0f2" />
 
+Daarna heb ik een document toegevoegd met informatie over mezelf (zie screenshot hieronder).
+
 <img width="496" height="405" alt="image" src="https://github.com/user-attachments/assets/a6e4a476-0764-414c-ad5f-7294405cf40f" />
 
-<img width="963" height="460" alt="image" src="https://github.com/user-attachments/assets/f955dce1-6218-4e75-88ef-5e302736632b" />
+### MongoDB beheren via Dockercommando’s
+
+Ik heb ook enkele Dockercommando’s gebruikt om mijn MongoDB-container te beheren.
+
+Actieve containers bekijken:
+
+> docker ps
+
+Container stoppen:
+
+> docker stop mongodb_container
+
+Container opnieuw starten:
+
+> docker start mongodb_container
+
+MongoDB shell openen:
+
+> docker exec -it mongodb_container mongosh -u admin -p admin123
+
+In de MongoDB shell kan ik dan bijvoorbeeld databases en collections bekijken:
+
+> show dbs
+> use schooldb
+> show collections
+> db.studenten.find()
 
 <img width="1886" height="950" alt="image" src="https://github.com/user-attachments/assets/89f1bd30-31d3-4167-8e78-0694e4481ea9" />
 
+### Persistente opslag met Docker volumes
+
+In mijn Docker Compose bestand gebruik ik een volume:
+
+> volumes:
+>   - mongo_data:/data/db
+
+Dit volume zorgt ervoor dat de data van MongoDB bewaard blijft, ook wanneer de container gestopt of opnieuw aangemaakt wordt.
+
+Zonder volume zou de data verloren kunnen gaan wanneer de container verwijderd wordt.
+
+Ik kan de volumes bekijken met:
+
+> docker volume ls
+
+<img width="1062" height="162" alt="image" src="https://github.com/user-attachments/assets/4ee29a11-0183-46e5-98d2-b1369d18ed4e" />
+
+Belangrijk: wanneer je dit commando gebruikt blijven volumes behouden:
+
+> docker compose down
+
+Maar wanneer je dit gebruikt worden volumes verwijderd:
+
+> docker compose down -v
+
+Daarom moet je voorzichtig zijn met -v want daarmee kan je ook je databasegegevens verwijderen.
+
+### Back-up maken
+
+Voor beheer is het ook belangrijk dat er een back-up gemaakt kan worden.
+
+Ik heb een back-up gemaakt met mongodump.
+
+> docker exec mongodb_container mongodump --username admin --password admin123 --authenticationDatabase admin --db schooldb --archive=/tmp/schooldb.archive
+
+Daarna heb ik de back-up uit de container gekopieerd naar mijn computer:
+
+> docker cp mongodb_container:/tmp/schooldb.archive ./schooldb.archive
+
 <img width="1893" height="272" alt="image" src="https://github.com/user-attachments/assets/703ef701-317a-495c-9eb2-b15dfeb41289" />
 
+### Schaalbaarheid
+
+MongoDB is geschikt voor schaalbare toepassingen. Bij grotere projecten kan MongoDB gebruikt worden met replica sets of sharding.
+
+Replica sets zorgen voor meerdere kopieën van de database waardoor de database betrouwbaarder wordt.
+
+Sharding verdeelt data over meerdere servers waardoor MongoDB beter kan omgaan met grote hoeveelheden data.
+
+Voor deze opdracht gebruik ik één MongoDB-container omdat dit voldoende is voor een lokale demo.
+
+<img width="963" height="460" alt="image" src="https://github.com/user-attachments/assets/f955dce1-6218-4e75-88ef-5e302736632b" />
