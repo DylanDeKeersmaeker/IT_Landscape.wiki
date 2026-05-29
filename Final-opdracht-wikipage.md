@@ -437,6 +437,8 @@ Daarna heb ik een document toegevoegd met informatie over mezelf (zie screenshot
 
 <img width="496" height="405" alt="image" src="https://github.com/user-attachments/assets/a6e4a476-0764-414c-ad5f-7294405cf40f" />
 
+<img width="960" height="297" alt="image" src="https://github.com/user-attachments/assets/7431c87f-486b-4ed6-b0cf-5b83059c57f2" />
+
 ### MongoDB beheren via Dockercommando’s
 
 Ik heb ook enkele Dockercommando’s gebruikt om mijn MongoDB-container te beheren.
