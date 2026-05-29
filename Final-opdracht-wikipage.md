@@ -1,9 +1,12 @@
-# Op deze wiki vind je alles over wat docker is en hoe je het gebruikt.
+# IT Landscape eindopdracht
+
+In deze wiki documenteer ik mijn opdrachten rond Docker, WordPress, MongoDB en CI/CD pipelines.
+
 <img width="1367" height="250" alt="ChatGPT Image 10 mrt 2026, 14_13_24" src="https://github.com/user-attachments/assets/1cff15be-3d93-47fa-a5ae-70324c457eec" />
 
-# **Inleiding tot Docker**
+# Inleiding tot Docker
 
-### Wat is Docker?
+## Wat is Docker?
 
 Docker is eigenlijk een manier om programma’s in een soort afgesloten “mini-omgeving” te laten draaien. Zo’n omgeving noemt men een container.
 
@@ -21,7 +24,7 @@ alles wat de applicatie nodig heeft zit in die doos en die doos kan je gewoon me
 
 
 
-# Waarom gebruiken developers Docker?
+## Waarom gebruiken developers Docker?
 
 Docker wordt vooral gebruikt omdat het enorm veel tijd en frustratie bespaart.
 
@@ -49,7 +52,7 @@ Bijvoorbeeld:
 Een backendproject kan lokaal perfect werken op jouw laptop, maar totaal crashen op die van je teamgenoot. Met Docker draait het bij iedereen identiek.
 
 
-# Historische context
+## Historische context
 
 Containers bestonden eigenlijk al langer in Linux, maar ze waren vroeger vrij moeilijk om mee te werken.
 
@@ -85,7 +88,7 @@ Vandaag wordt Docker overal gebruikt:
 Zelfs grote bedrijven zoals Netflix, Spotify en Google gebruiken containertechnologie.
 
 
-# Stappenplan voor de installatie van Docker
+## Stappenplan voor de installatie van Docker
 
 ### Stap 1: Docker Desktop downloaden
 Ga naar: https://www.docker.com/products/docker-desktop/
@@ -105,7 +108,7 @@ Open Docker Desktop.
 <img width="550" height="497" alt="image" src="https://github.com/user-attachments/assets/3a4b35fb-8776-4545-a8e9-1345d6720b90" />
 
 
-# Basis Dockercommando’s
+## Basis Dockercommando’s
 
 > **Docker ps**
 
@@ -133,7 +136,7 @@ Dit is een handig commando wanneer je een container niet meer nodig hebt.
 
 <img width="545" height="52" alt="image" src="https://github.com/user-attachments/assets/89368e4a-ddfe-4d34-975e-123862d2728e" />
 
-# Dockerfile
+## Dockerfile
 ### Wat is een Dockerfile?
 
 Een Dockerfile is een tekstbestand met instructies waarmee Docker automatisch een image kan bouwen.
@@ -155,7 +158,7 @@ Hierin staat:
 
 * EXPOSE 80 - Geeft aan dat de container poort 80 gebruikt. Poort 80 is de standaardpoort voor websites en HTTP-verkeer.
 
-# Docker Compose
+## Docker Compose
 
 Docker Compose is een hulpmiddel van Docker waarmee je meerdere containers tegelijk kan starten en beheren.
 
@@ -170,7 +173,7 @@ In plaats van die containers één voor één manueel te starten, zet je alles s
 
 Daarna kan je alles starten met één commando:
 
-> **docker compose up**
+> docker compose up
 
 Docker Compose zorgt dan zelf voor:
 
@@ -180,7 +183,7 @@ Docker Compose zorgt dan zelf voor:
 * instellingen doorgeven
 * services samen opstarten
 
-## Waarvoor wordt Docker Compose gebruikt?
+### Waarvoor wordt Docker Compose gebruikt?
 
 Docker Compose wordt vooral gebruikt bij projecten die uit meerdere onderdelen bestaan.
 
@@ -194,7 +197,7 @@ Een webshop kan bestaan uit:
 
 Zonder Docker Compose moet je al die onderdelen apart starten. Met Docker Compose beschrijf je alles in één bestand waardoor het veel overzichtelijker wordt.
 
-## Voorbeeld van een Docker Compose bestand:
+### Voorbeeld van een Docker Compose bestand:
 
 <img width="217" height="106" alt="image" src="https://github.com/user-attachments/assets/17c95293-180b-4e74-84d1-ec1a6d47aa9f" />
 
